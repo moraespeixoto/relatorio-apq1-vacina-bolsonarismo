@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bolsonarismo, hesitação e poder local na erosão da vacinação infantil brasileira — Relatório final APQ1/Faperj</title>
+<style>
+  :root{
+    --tinta:#1a1a1a; --meia:#555; --linha:#e2e2e2; --fundo:#fbfaf8;
+    --azul:#0072B2; --verde:#009E73; --vermelho:#D55E00; --card:#ffffff;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--fundo); color:var(--tinta);
+    font-family:"Liberation Sans","Helvetica Neue",Arial,sans-serif;
+    line-height:1.6; font-size:17px;
+  }
+  .wrap{max-width:820px; margin:0 auto; padding:0 22px}
+  header{
+    background:linear-gradient(160deg,#12303f,#1a4a5e); color:#fff;
+    padding:64px 0 52px; border-bottom:4px solid var(--verde);
+  }
+  header .wrap{max-width:820px}
+  .selo{font-size:13px; letter-spacing:.08em; text-transform:uppercase; opacity:.85; margin:0 0 14px}
+  h1{font-size:2.15rem; line-height:1.15; margin:0 0 12px; font-weight:700}
+  .sub{font-size:1.12rem; opacity:.92; margin:0 0 20px; font-weight:400}
+  .autor{font-size:.98rem; opacity:.85}
+  .rascunho{
+    display:inline-block; margin-top:20px; background:rgba(255,255,255,.14);
+    border:1px solid rgba(255,255,255,.3); border-radius:20px;
+    padding:5px 14px; font-size:.82rem; letter-spacing:.02em;
+  }
+  main{padding:44px 0 60px}
+  h2{font-size:1.5rem; margin:38px 0 10px; padding-bottom:6px; border-bottom:2px solid var(--linha)}
+  h3{font-size:1.05rem; margin:26px 0 4px; color:#12303f}
+  p{margin:.7em 0}
+  .lead{font-size:1.08rem; color:#2a2a2a}
+  a{color:var(--azul); text-decoration:none}
+  a:hover{text-decoration:underline}
+  .destaque{background:#fff; border-left:4px solid var(--verde); padding:14px 18px; margin:22px 0; border-radius:0 8px 8px 0}
+  .toc{list-style:none; padding:0; margin:24px 0}
+  .toc li{
+    background:var(--card); border:1px solid var(--linha); border-radius:10px;
+    margin:12px 0; padding:16px 18px; display:flex; gap:16px; align-items:flex-start;
+    transition:box-shadow .15s, transform .15s;
+  }
+  .toc li:hover{box-shadow:0 4px 16px rgba(0,0,0,.07); transform:translateY(-1px)}
+  .num{
+    flex:0 0 46px; height:46px; border-radius:9px; display:flex; align-items:center;
+    justify-content:center; font-weight:700; font-size:1.05rem; color:#fff; background:#12303f;
+  }
+  .num.d{background:var(--vermelho)}   /* demanda */
+  .num.h{background:var(--azul)}       /* dobradiça */
+  .num.o{background:var(--verde)}      /* oferta */
+  .num.t{background:#7a6f8f}           /* teórico */
+  .num.m{background:#7a6f8f}           /* medida */
+  .eixo.m{background:#ece7f5; color:#4a3a6b}
+  .ct{flex:1 1 auto; min-width:0}
+  .ct .tit{font-weight:600; font-size:1.05rem; margin:0 0 3px}
+  .ct .dsc{font-size:.93rem; color:var(--meia); margin:0 0 6px}
+  .ct .meta{font-size:.82rem; color:#8a8a8a}
+  .eixo{display:inline-block; font-size:.72rem; text-transform:uppercase; letter-spacing:.04em;
+        padding:2px 8px; border-radius:10px; margin-left:6px; vertical-align:middle}
+  .eixo.d{background:#fbe6da; color:#8a3500}
+  .eixo.h{background:#dbeefb; color:#004a73}
+  .eixo.o{background:#d9f2e9; color:#005a40}
+  .cta{
+    display:block; text-align:center; background:#12303f; color:#fff; border-radius:10px;
+    padding:16px; margin:26px 0; font-weight:600; font-size:1.05rem;
+  }
+  .cta:hover{background:#1a4a5e; text-decoration:none}
+  footer{border-top:1px solid var(--linha); padding:30px 0 50px; color:var(--meia); font-size:.9rem}
+  @media (max-width:600px){ h1{font-size:1.7rem} body{font-size:16px} .num{flex-basis:40px;height:40px} }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <p class="selo">Relatório final — APQ1 / Faperj</p>
+    <h1>Bolsonarismo, hesitação e poder local na erosão da vacinação infantil brasileira</h1>
+    <p class="sub">Um estudo em cinco capítulos sobre a política na provisão de bens públicos de saúde</p>
+    <p class="autor">Vitor Peixoto (UENF) e colaboradores</p>
+    <span class="rascunho">Versão final em correção — auditoria concluída</span>
+  </div>
+</header>
+
+<main>
+<div class="wrap">
+
+  <p class="lead">Entre meados da década de 2010 e a pandemia, a cobertura vacinal infantil brasileira
+  — por décadas um caso de sucesso do SUS — entrou em colapso, em paralelo à ascensão do bolsonarismo.
+  Este relatório reúne, como um livro, um capítulo teórico e cinco estudos empíricos que, lidos na
+  ordem, respondem a uma pergunta de saúde pública e de ciência política: <strong>por qual canal a
+  política moveu a vacinação?</strong></p>
+
+  <div class="destaque">
+    <p style="margin:0"><strong>A tese, em uma frase.</strong> A política moveu a vacinação infantil por um
+    canal de <strong>demanda</strong>, visível no indivíduo e no território, e por um canal de
+    <strong>oferta</strong> que responde à ruptura da continuidade administrativa, não à cor do governo.
+    A magnitude do que se mede no canal de demanda depende da <strong>regra de denominador</strong>, e o
+    capítulo 5 entrega a base para reestimar a série sob regra única.</p>
+  </div>
+
+  <p>Os capítulos estão na <strong>ordem do argumento</strong>, não na da cronologia: do micro ao macro
+  e da demanda à oferta. O capítulo 1 estabelece o mecanismo no indivíduo; o 2 o leva ao agregado
+  municipal; o 3 é a <em>dobradiça</em> que remove a explicação rival da gestão partidária; o 4 fecha
+  pelo lado da oferta, com um choque exógeno sobre a capacidade estatal; o 5 examina a regra que produz
+  a cobertura que os anteriores usam como desfecho.</p>
+
+  <a class="cta" href="RELATORIO_COMPLETO.pdf">📘 Baixar o relatório completo (PDF, 344 pp.)</a>
+  <p style="text-align:center;margin-top:-8px"><a href="pdf/resumo_executivo.pdf">Resumo executivo (PDF, 4 pp.)</a></p>
+
+  <h2>Sumário</h2>
+  <ul class="toc">
+    <li>
+      <div class="num t">II</div>
+      <div class="ct">
+        <p class="tit"><a href="pdf/00_capitulo_teorico.pdf">Capítulo teórico — A política nos bens públicos de saúde</a></p>
+        <p class="dsc">Os quatro pilares: disposições anti-institucionais, sinalização de elite, poder subnacional e instabilidade burocrática. O vocabulário conceitual da decomposição demanda × oferta.</p>
+        <p class="meta">Fundamentação · 16 pp · PDF</p>
+      </div>
+    </li>
+    <li>
+      <div class="num d">1</div>
+      <div class="ct">
+        <p class="tit"><a href="pdf/cap1_cara_democracia.pdf">Antes da vacina, além da pandemia</a> <span class="eixo d">demanda</span></p>
+        <p class="dsc">Bolsonarismo e a politização das crenças sanitárias no Brasil. Survey (opinião pública INCT e séries Datafolha): quem hesita, quem desconfia, como a identidade política reorganiza crenças que eram consensuais — antes da pandemia.</p>
+        <p class="meta">Nível individual · 62 pp · PDF</p>
+      </div>
+    </li>
+    <li>
+      <div class="num d">2</div>
+      <div class="ct">
+        <p class="tit"><a href="pdf/cap2_vacinacao_bolsonarismo.pdf">Quatro fases de uma erosão</a> <span class="eixo d">demanda</span></p>
+        <p class="dsc">O efeito agregado do bolsonarismo municipal sobre a cobertura vacinal infantil do PNI (2012–2022). O gradiente abre-se em 2018, concentra-se nas vacinas de retorno e poupa a dose de nascimento — assinatura de demanda, não de oferta.</p>
+        <p class="meta">Agregado municipal / observacional · 76 pp · PDF</p>
+      </div>
+    </li>
+    <li>
+      <div class="num h">3</div>
+      <div class="ct">
+        <p class="tit"><a href="pdf/cap3_poder_local.pdf">A cor da entrega</a> <span class="eixo h">dobradiça</span></p>
+        <p class="dsc">O partido do prefeito importa para a vacinação infantil? Isola o poder local — cor, orçamento, instituições, transição — e mostra que nenhuma porta desloca a entrega. Remove o confundidor de oferta e transforma a correlação do cap. 2 numa atribuição defendida.</p>
+        <p class="meta">Poder local · 49 pp · PDF</p>
+      </div>
+    </li>
+    <li>
+      <div class="num o">4</div>
+      <div class="ct">
+        <p class="tit"><a href="pdf/cap4_eleicoes_suplementares.pdf">Instabilidade política e provisão de bens públicos</a> <span class="eixo o">oferta</span></p>
+        <p class="dsc">Evidência quase-experimental das eleições suplementares sobre a atenção básica. Quando a cassação de um prefeito rompe a continuidade da burocracia por causa exógena, a provisão de saúde se desorganiza — o eixo da capacidade estatal em estado puro.</p>
+        <p class="meta">Capacidade estatal / quase-experimental · 71 pp · PDF</p>
+      </div>
+    </li>
+    <li>
+      <div class="num m">5</div>
+      <div class="ct">
+        <p class="tit"><a href="pdf/cap5_medida_cobertura.pdf">A medida da cobertura</a> <span class="eixo m">medida</span></p>
+        <p class="dsc">A regra que transforma doses em cobertura. O denominador como decisão administrativa, o deslocamento que ele produz e o que a série publicada permite comparar.</p>
+        <p class="meta">Medida / metodologia · 25 pp · PDF</p>
+      </div>
+    </li>
+    <li>
+      <div class="num t">Σ</div>
+      <div class="ct">
+        <p class="tit"><a href="pdf/sintese.pdf">Síntese — O que os cinco estudos dizem juntos</a></p>
+        <p class="dsc">Discussão integrada, conclusão e agenda. A tensão entre a medida e os resultados, a reconciliação entre os capítulos e o que fica para o próximo projeto.</p>
+        <p class="meta">Síntese · 14 pp · PDF</p>
+      </div>
+    </li>
+    <li>
+      <div class="num t">A</div>
+      <div class="ct">
+        <p class="tit"><a href="pdf/apendices.pdf">Apêndices — Normas, tabelas e reprodutibilidade</a></p>
+        <p class="dsc">As notas técnicas do denominador, as tabelas complementares do capítulo 5 e o roteiro de reprodução do livro.</p>
+        <p class="meta">Apêndices · 8 pp · PDF</p>
+      </div>
+    </li>
+  </ul>
+
+  <h2>O que o relatório estabelece</h2>
+  <p><strong>A demanda</strong> — o cidadão bolsonarista que hesita — aparece no indivíduo (cap. 1) e na
+  associação municipal (cap. 2), e resiste à explicação rival da gestão partidária (cap. 3).
+  <strong>A oferta</strong> — a capacidade estatal de entregar — importa, mas responde à estabilidade
+  institucional, não à cor partidária: só um choque exógeno sobre a burocracia a move (cap. 4). A
+  <strong>medida</strong> é o terceiro termo. A cobertura é uma razão, o denominador é uma regra
+  administrativa, e a regra desloca o nível da série (cap. 5). O livro não afirma que a associação
+  desaparece quando a regra muda, nem que ela se mantém com a mesma magnitude. Afirma que a magnitude
+  depende da regra e entrega a base para reestimar a série sob regra única.</p>
+
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Cada capítulo é autossuficiente e reprodutível: traz o próprio código, a bibliografia verificada
+    e os dados tratados, com todos os valores computados no <em>render</em>. O bolsonarismo do
+    eleitorado é harmonizado entre os capítulos (voto em Bolsonaro no 1º turno de 2018, pré-tratamento).</p>
+    <p>Pesquisa financiada pela Faperj (APQ1). Versão final em correção após auditoria acadêmica, 2026.</p>
+  </div>
+</footer>
+</body>
+</html>
